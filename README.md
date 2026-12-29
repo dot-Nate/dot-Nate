@@ -1,4 +1,4 @@
-<img width="100%" src="./dot-nate.svg" alt="dot-Nate, full stack developer and lead developer in entertainment. A wolf howls beneath a cyan moon." />
+<img width="100%" src="./dot-nate.svg" alt="dot-Nate, Lead Software Engineer, Entertainment. A wolf howls beneath a cyan moon." />
 
 <details>
 <summary>Open the flight recorder</summary>
